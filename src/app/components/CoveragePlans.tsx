@@ -2,7 +2,6 @@
 /* eslint-disable @next/next/no-img-element */
 import { motion, Variants } from "framer-motion";
 
-const imgBackground = "/figma/5b2acc41-27b8-4583-a305-c35305e23f2b.png";
 const imgCorporateIllus = "/figma/9cac1ba8-de89-4051-9d6b-4c6a4134ed6a.png";
 const imgRetailIllus = "/figma/4b64c102-5685-44b5-9ea8-3ee69e54cd33.png";
 const imgBadgeMedal = "/figma/813af92c-d57b-48f5-9334-60fa0ce70419.png";

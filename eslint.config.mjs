@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local utility scripts that are not part of the Next.js app runtime.
+    "download_figma.js",
+    "patch.js",
   ]),
 ]);
 
