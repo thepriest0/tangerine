@@ -145,7 +145,9 @@ export default function Hero() {
               style={{
                 "--btn-gap": v(2), "--btn-p": `${v(20)} ${v(24)}`, "--btn-rad": v(40),
                 border: "1.6px solid rgba(255,255,255,0.2)",
-                backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 326 67' xmlns='http://www.w3.org/2000/svg'><rect width='100%25' height='100%25' fill='url(%23g)'/><defs><radialGradient id='g' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-1.0421e-13 26.802 -136.87 -1.2581e-12 163 -223.1)'><stop stop-color='%23fff' offset='0'/><stop stop-color='%23ffe4bf' offset='.25'/><stop stop-color='%23ffc880' offset='.5'/><stop stop-color='%23ffba60' offset='.625'/><stop stop-color='%23ffad40' offset='.75'/><stop stop-color='%23ff9f20' offset='.875'/><stop stop-color='%23ff9100' offset='1'/></radialGradient></defs></svg>\")",
+                backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 326 67' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'><rect width='100%25' height='100%25' fill='url(%23g)'/><defs><radialGradient id='g' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-1.0421e-13 26.802 -136.87 -1.2581e-12 163 -223.1)'><stop stop-color='%23fff' offset='0'/><stop stop-color='%23ffe4bf' offset='.25'/><stop stop-color='%23ffc880' offset='.5'/><stop stop-color='%23ffba60' offset='.625'/><stop stop-color='%23ffad40' offset='.75'/><stop stop-color='%23ff9f20' offset='.875'/><stop stop-color='%23ff9100' offset='1'/></radialGradient></defs></svg>\")",
+                backgroundSize: "100% 100%",
+                backgroundRepeat: "no-repeat",
                 boxShadow: "0px 2px 10px 0px rgba(79,79,79,0.2)",
               } as React.CSSProperties}
             >
